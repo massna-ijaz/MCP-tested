@@ -1,0 +1,13 @@
+[project]
+name = "mcp-agent-chatbot"
+version = "1.0.0"
+description = "A Groq-powered Agentic AI chatbot using a local Python MCP server"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "groq>=0.31,<1",
+    "mcp>=1.19,<3",
+    "python-dotenv>=1.0,<2",
+    "uvicorn[standard]>=0.34,<1",
+]
+
